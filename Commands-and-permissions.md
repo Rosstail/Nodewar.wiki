@@ -18,6 +18,10 @@
 
 /nodewar admin empire remove [player]             : nodewar.admin.empire.remove (OP) : Remove empire from player
 
+
+***
+
+
 NODEWAR TERRITORY COMMANDS
 
 Territory commands uses the location as a cascade like this `world/territory/point`.
