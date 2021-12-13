@@ -35,6 +35,9 @@ You can put unlimited amount of territories on a single file.
 
 
 ## CAPTURE POINTS
+
+You can put unlimited amount of points in a territory. Points can be outside the territory region. You can put no point to avoid conquest even with a vulnerable territory.
+
 ```yaml
 #same file
 <territoryName>:
@@ -46,9 +49,11 @@ You can put unlimited amount of territories on a single file.
                 bonus-conquer-point: <int>
                 max-capture-time: <int>
                 attacker-ratio-needed: <float>
+            <point2RegionName>:
+                #here we go again
 ```
 
-* <pointRegionName>:  set the worldguard region name used as capture point. Should be unique per world.
+* <territoryName>.options.cpture-points.<pointRegionName>: Set the worldguard region name used as capture point. Should be unique per world.
 * display: The displayed name of point in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimal colours.
 * bonus-conquer-point: the amount of points inflicted or restored to the territory it belongs, depending if the owner is attacker or defender.
 * max-capture-time: The time needed to change the point status. For an entire capture, must be done twice: neutral then capture.
@@ -57,4 +62,4 @@ You can put unlimited amount of territories on a single file.
 ***
 
 
-Some datas will be writed on the territory/point files, such as health, territory owner and vulnerability inside <territoryName>.data . Be careful upon edition if the server changes territory or points data.
+Some datas will be writed on the territory/point files, such as health, territory owner and vulnerability inside `<territoryName>.data`. Be careful upon edition if the server changes territory or points data.
