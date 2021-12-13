@@ -1,0 +1,60 @@
+## WORLDS
+
+To enable the conquest system in a world, you just have to add a folder with the name of your world in `plugins/Nodewar/worlds/`
+* Example for the world `Earth` : `plugins/Nodewar/worlds/Earth/`
+
+Inside, you can create every .yml files you want to organize your territories.
+
+## TERRITORIES
+
+You can put unlimited amount of file on the world folder.
+You can put unlimited amount of territories on a single file.
+
+```yaml
+#plugins/Nodewar.worlds/worldname/filename.yml
+
+<territoryName>:
+  options:
+    display: <String>
+    region: <String>
+    max-resistance: <int>
+    is-vulnerable: <boolean>
+  can-attack:
+    - <String>
+    - <String>
+  capture-points:
+    point1: #Check the point system below
+```
+
+<territoryName> : The identifier of the territory. Must be unique per world and contains simple characters, please avoid quotes or spaces.
+<territoryName>.options.display : The displayed name of territory in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimals.
+<territoryName>.options.region: : set the worldguard region name you want as a territory. Should be unique per world.
+<territoryName>.options.max-resistance : The score that a territory can take before cancelling an assault or being captured.
+<territoryName>.options.is-vulnerable : Set the territory as vulnerable or not by default. Useful to create an empire spawn and losing everything.
+<territoryName>.can-attack: a list of territories identifier this territory can attack.
+
+
+## CAPTURE POINTS
+```yaml
+#same file
+<territoryName>:
+    options:
+        #hp, vulnerability, display, region, etc...
+        capture-points:
+            <pointRegionName>:
+                display: <String>
+                bonus-conquer-point: <int>
+                max-capture-time: <int>
+                attacker-ratio-needed: <float>
+```
+
+<pointRegionName>:  set the worldguard region name used as capture point. Should be unique per world.
+display: The displayed name of point in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimal colours.
+bonus-conquer-point: the amount of points inflicted or restored to the territory it belongs, depending if the owner is attacker or defender.
+max-capture-time: The time needed to change the point status. For an entire capture, must be done twice: neutral then capture.
+attacker-ratio-needed: The ratio of player of the stronger attacker empire (multiple empire attacking the same point are just struggling unless an empire is way stronger) against the defender empire. 1 means that all players must be from a unique attacker nation, when 0.5 means that 50% percent of players on point must be from the strongest attacking empire against the defenders.
+
+***
+
+
+Some datas will be writed on the territory/point files, such as health, territory owner and vulnerability inside <territoryName>.data . Be careful upon edition if the server changes territory or points data.
