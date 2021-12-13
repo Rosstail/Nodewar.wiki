@@ -53,11 +53,11 @@ You can put unlimited amount of points in a territory. Points can be outside the
                 #here we go again
 ```
 
-* <territoryName>.options.cpture-points.<pointRegionName>: Set the worldguard region name used as capture point. Should be unique per world.
-* <territoryName>.options.cpture-points.display: The displayed name of point in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimal colours.
-* <territoryName>.options.cpture-points.bonus-conquer-point: the amount of points inflicted or restored to the territory it belongs, depending if the owner is attacker or defender.
-* <territoryName>.options.cpture-points.max-capture-time: The time needed to change the point status. For an entire capture, must be done twice: neutral then capture.
-* <territoryName>.options.cpture-points.attacker-ratio-needed: The ratio of player of the stronger attacker empire (multiple empire attacking the same point are just struggling unless an * empire is way stronger) against the defender empire. 1 means that all players must be from a unique attacker nation, when 0.5 means that 50% percent of players on point must be from the strongest attacking empire against the defenders.
+* <territoryName>.options.capture-points.<pointRegionName>: Set the worldguard region name used as capture point. Should be unique per world.
+* <territoryName>.options.capture-points.display: The displayed name of point in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimal colours.
+* <territoryName>.options.capture-points.bonus-conquer-point: the amount of points inflicted or restored to the territory it belongs, depending if the owner is attacker or defender.
+* <territoryName>.options.capture-points.max-capture-time: The time needed to change the point status. For an entire capture, must be done twice: neutral then capture.
+* <territoryName>.options.capture-points.attacker-ratio-needed: The ratio of player of the stronger attacker empire (multiple empire attacking the same point are just struggling unless an * empire is way stronger) against the defender empire. 1 means that all players must be from a unique attacker nation, when 0.5 means that 50% percent of players on point must be from the strongest attacking empire against the defenders.
 
 ***
 
