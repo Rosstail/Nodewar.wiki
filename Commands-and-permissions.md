@@ -34,10 +34,10 @@ Territory commands uses the location as a cascade like this `world/territory/poi
 * Use only the world/territory/point will affect the point.
 `ex: /nodewar territory earth/europe/france setempire GRAY` -> The point france inside the territory europe in world earth is now owned by GRAY empire.
 
-/nodewar territory [[world]/(territory)/(point)]                     : nodewar.territory (OP)            : Displays help for territory commands
+`/nodewar territory [[world]/(territory)/(point)]`                    : nodewar.territory (OP)            : Displays help for territory commands
 
-/nodewar territory [[world]/[territory]] vulnerability [true/false]  : nodewar.territory.vulnerability (OP)      : Enable or disable territory vulnerability to assaults
+`/nodewar territory [[world]/[territory]] vulnerability [true/false]`  : nodewar.territory.vulnerability (OP)      : Enable or disable territory vulnerability to assaults
 
-/nodewar territory [[world]/(territory)/(point)] setempire [empire]  : nodewar.territory.setempire (OP)  : Set the empire as owner of location
+`/nodewar territory [[world]/(territory)/(point)] setempire [empire]`  : nodewar.territory.setempire (OP)  : Set the empire as owner of location
 
-/nodewar territory [[world]/(territory)/(point)] neutralize          : nodewar.territory.neutralize (OP)            : Remove current empire owner from location
+`/nodewar territory [[world]/(territory)/(point)] neutralize`          : nodewar.territory.neutralize (OP)            : Remove current empire owner from location
