@@ -1,3 +1,5 @@
+## SIMPLE COMMANDS
+
 /nodewar                                          : nodewar (default)                : Displays help
 
 /nodewar help                                     : nodewar.help (default)           : Displays help
@@ -22,7 +24,7 @@
 ***
 
 
-NODEWAR TERRITORY COMMANDS
+## NODEWAR TERRITORY COMMANDS
 
 Territory commands uses the location as a cascade like this `world/territory/point`.
 * Use the world only will affect every territories (and points) in the selected world. 
