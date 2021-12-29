@@ -1,24 +1,24 @@
 ## SIMPLE COMMANDS
 
-/nodewar                                          : nodewar (default)                : Displays help
+`/nodewar`                                          : nodewar (default)                : Displays help
 
-/nodewar help                                     : nodewar.help (default)           : Displays help
+`/nodewar help`                                     : nodewar.help (default)           : Displays help
 
-/nodewar empire                                   : nodewar.empire (default)         : Displays empire help commands
+`/nodewar empire`                                   : nodewar.empire (default)         : Displays empire help commands
 
-/nodewar empire join [empire]                     : nodewar.empire.join (default)    : Join an empire. Player only
+`/nodewar empire join [empire]`                     : nodewar.empire.join (default)    : Join an empire. Player only
 
-/nodewar empire leave                             : nodewar.empire.leave (default)   : Leave current empire. Player only
+`/nodewar empire leave`                             : nodewar.empire.leave (default)   : Leave current empire. Player only
 
-/nodewar admin                                    : nodewar.admin (OP)               : Displays admin help
+`/nodewar admin`                                    : nodewar.admin (OP)               : Displays admin help
 
-/nodewar admin player [player]                    : nodewar.admin.player (OP)        : displays gui for player management. Player only
+`/nodewar admin player [player]`                    : nodewar.admin.player (OP)        : displays gui for player management. Player only
 
-/nodewar admin territory                          : nodewar.admin.territory (OP)     : displays gui for world/territory/point management. Player only
+`/nodewar admin territory`                          : nodewar.admin.territory (OP)     : displays gui for world/territory/point management. Player only
 
-/nodewar admin empire set [player] [empire]       : nodewar.admin.empire.set (OP)    : Set empire to player
+`/nodewar admin empire set [player] [empire]`       : nodewar.admin.empire.set (OP)    : Set empire to player
 
-/nodewar admin empire remove [player]             : nodewar.admin.empire.remove (OP) : Remove empire from player
+`/nodewar admin empire remove [player]`             : nodewar.admin.empire.remove (OP) : Remove empire from player
 
 
 ***
