@@ -89,7 +89,7 @@ Nodewar provides some custom placeholders that you can use both in Nodewar itsel
 * `%nodewar_territory_regendamage%` : Shows how many resistance per second the territory lose or wins
 * `%nodewar_territory_empire_owner%` : Shows the empire of the territory
 * `%nodewar_territory_empire_advantage%` : Shows which empire has the advantage
-* `%nodewar_territory_damaged% : Shows if the territory has been attacked (mostly, if terrtory is under attack)
+* `%nodewar_territory_damaged%` : Shows if the territory has been attacked (mostly, if terrtory is under attack)
     
 * `%nodewar_point_name%` : Shows point identifier
 * `%nodewar_point_territory%` : Shows the territory of the point
