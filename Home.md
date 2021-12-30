@@ -2,7 +2,7 @@ Welcome to the NodeWar wiki!
 
 ***
 ### DEFAUT MAP
-You can use the default config along with [This map](https://www.dropbox.com/s/32zqk0yf9igbv0d/conquer.zip?dl=0)
+You can use the default config along with [This map and worldguard regions](https://www.dropbox.com/sh/yvzf6ss29eucw30/AADLNTP5AFNgWGPDoJKDYIopa?dl=0)
 
 ***
 
