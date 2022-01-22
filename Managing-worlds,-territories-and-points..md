@@ -19,6 +19,7 @@ You can put unlimited amount of territories on a single file.
     region: <String>
     max-resistance: <int>
     is-vulnerable: <boolean>
+    is-anchor: <boolean>
   can-attack:
     - <String>
     - <String>
@@ -31,6 +32,7 @@ You can put unlimited amount of territories on a single file.
 * <territoryName>.options.region: : set the worldguard region name you want as a territory. Should be unique per world.
 * <territoryName>.options.max-resistance : The score that a territory can take before cancelling an assault or being captured.
 * <territoryName>.options.is-vulnerable : Set the territory as vulnerable or not by default. Useful to create an empire spawn and losing everything.
+* <territoryName>.options.is-anchor: False by default. If set to true, an empire without territory can capture this territory.
 * <territoryName>.can-attack: a list of territories identifier this territory can attack.
 
 
