@@ -37,6 +37,19 @@ territory-invulnerable: <String>
 point-set-empire: <String>
 point-neutralize: <String>
 
+bossbar:
+  territory:
+    neutral: <String>
+    under-capture: <String>
+    struggle: <String>
+    on-defense: <String>
+  point:
+    neutral: <String>
+    under-capture: <String>
+    neutralizing: <String>
+    on-defense: <String>
+    struggle: <String>
+
 location-does-not-exist: <String>
 world-not-used: <String>
 
