@@ -33,7 +33,7 @@ You can put unlimited amount of territories on a single file.
 * <territoryName>.options.max-resistance : The score that a territory can take before cancelling an assault or being captured.
 * <territoryName>.options.is-vulnerable : Set the territory as vulnerable or not by default. Useful to create an empire spawn and losing everything.
 * <territoryName>.options.is-node: False by default. If set to true, an empire without territory can capture this territory if this node does not need another node linked to this territoryto be captured.
-* <territoryName>.options.must-connect-to-node: True by default. If set to true, The attacking empire must have at least one node linked to this territory to engage.
+* <territoryName>.options.must-connect-to-node: If set to true, The attacking empire must have at least one node linked to this territory to engage. If unset, it is read by default as FALSE if territory is a node. If not a node, the default value will be TRUE.
 * <territoryName>.can-attack: a list of territories identifier this territory can attack.
 
 
