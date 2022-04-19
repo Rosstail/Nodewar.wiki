@@ -18,6 +18,7 @@ You can put unlimited amount of territories on a single file.
     display: <String>
     region: <String>
     max-resistance: <int>
+    must-connect-to-node: <boolean>
     is-vulnerable: <boolean>
     is-node: <boolean>
   can-attack:
@@ -31,6 +32,7 @@ You can put unlimited amount of territories on a single file.
 * <territoryName>.options.display : The displayed name of territory in commands, messages, GUI and bossbar. Compatible with Minecraft text format and hexadecimals.
 * <territoryName>.options.region: : set the worldguard region name you want as a territory. Should be unique per world.
 * <territoryName>.options.max-resistance : The score that a territory can take before cancelling an assault or being captured.
+* <territoryName>.options.must-connect-to-node : Default on True: if set, an attacker empire must have a node linked to this territory in order to capture it.
 * <territoryName>.options.is-vulnerable : Set the territory as vulnerable or not by default. Useful to create an empire spawn and losing everything.
 * <territoryName>.options.is-node: False by default. If set to true, an empire without territory can capture this territory if this node does not need another node linked to this territoryto be captured.
 * <territoryName>.options.must-connect-to-node: If set to true, The attacking empire must have at least one node linked to this territory to engage. If unset, it is read by default as FALSE if territory is a node. If not a node, the default value will be TRUE.
