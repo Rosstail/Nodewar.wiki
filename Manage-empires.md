@@ -1,19 +1,4 @@
-Creating an empire is really simple and there is multiple ways.
-
-You can create and manage as a player or OP with commands:
-
-ADMIN:
-* Create with : /nodewar admin empire create [Name]
-* Manage with : /nodewar admin empire edit [Name] [Option] [value]
-* Disband with: /nodewar admin empire disband [name]
-
-Player:
-* Create with : /nodewar empire create [Name]
-* Manage with : /nodewar empire edit [Name] [Option] [value]
-* Disband with: /nodewar empire disband [name]
-
-
-You just have this file in plugins/Nodewar/empires/ structure to follow:
+You can create empires with commands (see the Commands page) or by editing some files.
 
 ```yaml
 #plugins/Nodewar/empires/empirefileexample.yml
