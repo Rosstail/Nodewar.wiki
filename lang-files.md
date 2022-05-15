@@ -70,7 +70,7 @@ Nodewar provides some custom placeholders that you can use both in Nodewar itsel
 
 ### PLACEHOLDERS
 
-* `%nodwar_player_empire_display%` : Shows the empire name of the player
+* `%nodewar_player_empire_display%` : Shows the empire name of the player
 
 ### LOCAL PLACEHOLDERS
 * `%player%` : Shows the player name. If you place it before a command line, the command will launch the command. You may use it with a message placeholder that you can read below
