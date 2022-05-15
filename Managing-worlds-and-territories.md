@@ -36,7 +36,7 @@ You can put unlimited amount of territories on a single file.
 * <territoryName>.options.is-node: False by default. If set to true, an empire without territory can capture this territory if this node does not need another node linked to this territory to be captured.
 * <territoryName>.options.must-connect-to-node: If set to true, The attacking empire must have at least one node linked to this territory to engage. If unset, it is read by default as FALSE if territory is a node. If not a node, the default value will be TRUE.
 * <territoryName>.targets: a list of territories identifier this territory can attack.
-* <territoryName>.objective: This part will be written later.
+* <territoryName>.objective: The objective to defend or attack, optional. Check this page: [Objectives](https://github.com/Rosstail/Nodewar/wiki/Objectives)
 * <territoryName>.subterritories: The subterritories of this territory. If this terrritory is modified, they will be also affected. 
 
 Some datas will be writed on the territory files, such as health, territory owner and vulnerability inside `<territoryName>.data`. Be careful upon edition if the server changes territory or points data.
