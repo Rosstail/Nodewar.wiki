@@ -44,6 +44,10 @@ A folder named `Nodewar/` will be created on server startup.
 
 ## F.A.Q.
 
-How can I contact the developper ?
+How can I contact the developper or do some bug report ?
 > Ask on this website by creating an issue
 > Ask me on this discord server : [https://discord.gg/5g4fWeHAJD](https://discord.gg/5g4fWeHAJD)
+
+The players can join empires but they are not affected by the flags or their group dont changes !
+1. First, be sure that you have created the groups in your permission plugin with the same name used by your empire.
+2. If that doesn't work, maybe your permission plugin is not compatible with VaultAPI. In that case, I suggest you to contact the Vault dev or change your permission plugin.
