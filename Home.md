@@ -20,7 +20,7 @@ You can use the default config along with [This map and worldguard regions](http
 * [Dynmap]()
 
 
-**
+***
 
 ## Getting Started
 1. Download nodewar-<version>.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
