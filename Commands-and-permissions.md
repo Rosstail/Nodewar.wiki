@@ -1,6 +1,8 @@
 Here is a list of every commands and permissions of the plugin. permissions with wildcards `*` such as `nodewar.command.empire.*` are available too. These permissions are not assigned by default.
 
-## Basic commands (Default: True)
+## Basic commands
+
+Default: true
 
 | Syntax | permission |description | 
 | ------ | ---------- |----------- |
@@ -9,7 +11,9 @@ Here is a list of every commands and permissions of the plugin. permissions with
 | `/nodewar empire` | nodewar.command.empire |Displays a list of empire commands |
 | `/nodewar help` | nodewar.command.help |display the list of commands |
 
-## Empire commands (Default: True)
+## Empire commands
+
+Default: true
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
@@ -19,7 +23,9 @@ Here is a list of every commands and permissions of the plugin. permissions with
 | `/nodewar empire join [empire]` | nodewar.command.empire.join | Joins an empire|
 | `/nodewar empire leave` | nodewar.command.empire.leave | Leave current empire|
 
-### Empire edition commands (Default: True)
+### Empire edition commands
+
+Default: true
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
@@ -28,7 +34,9 @@ Here is a list of every commands and permissions of the plugin. permissions with
 | `/nodewar empire edit bossbarcolor [value]` | nodewar.command.empire.edit.bossbarcolor | (Owner only) Changes the bossbar color of the empire on advantages and owns - RED, BLUE, YELLOW, GREEN, WHITE, PURPLE, PINK |
 | `/nodewar empire edit color [value]` | nodewar.command.empire.edit.color | true | Changes the color displayed on the dynmap on territory owns. #RRGGBB (hexadecimal) |
 
-## Admin commands (Default: OP)
+## Admin commands
+
+Default: OP
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
@@ -37,7 +45,9 @@ Here is a list of every commands and permissions of the plugin. permissions with
 | `/nodewar admin territory` | nodewar.command.admin.territory | displays list of commands for territory |
 
 
-### Admin Empire commands (Default: OP)
+### Admin Empire commands 
+
+Default: OP
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
@@ -45,14 +55,18 @@ Here is a list of every commands and permissions of the plugin. permissions with
 | `/nodewar admin empire edit [empire] [option] [value]` | nodewar.command.admin.empire.edit | Changes some options of the selected empire (like the Empire edit commands) |
 | `/nodewar admin empire disband [empire]` | nodewar.admin.empire.disband | Disband the selected empire. |
 
-### Admin player commands (Default: True)
+### Admin player commands
+
+Default: OP
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
 | `/nodewar admin player setempire [player] [empire]` | nodewar.command.admin.player.setempire | Set empire to player |
 | `/nodewar admin player removeempire [player]` | nodewar.command.admin.player.removeempire | Remove empire to player |
 
-### Admin territory commands (Default: True)
+### Admin territory commands
+
+Default: OP
 
 The location must be a duo of World/Territory (such as `Earth/France`, `Earth/US` or `Earth/*`). Use a `*` behind a world will affect every territories inside.
 
