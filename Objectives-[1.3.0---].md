@@ -1,7 +1,6 @@
 An objective is a kind of gamemode for a territory that able empires to conquer or neutralize it. Soon, developpers will be able to add their own objective, inside Nodewar or as an add-on.
 
 ***
-
 ### Control
 
 In order to conquer a territory with this objective, the players of an empire must enter the territory region and stay inside. The defenders can counter (and cancel) by the same way.
@@ -22,6 +21,7 @@ brionac_plateau:
 * `attackers-ratio` : The percentage (from 0 as 0% to 1 as 100%) of attackers needed in order to conquer or neutralize the territory. If multiple empires reach this ratio, nobody will get the advantage, so no conquest or regen.
 * `neutral-period` : If enabled, when the defenders lose the territory, the territory will be neutralized instead of being immediatly conquered.
 
+***
 ### Struggle
 
 The struggle objective of a territory will check the empires of every territories used to conquer or defend it. Depending of who get the biggest score, the territory will lose or regain resistance. If the resistance is down to zero, the biggest attacker will conquer the territory.
@@ -51,6 +51,7 @@ fort_merceus:
 * `defense-regen`: The resistance given to the objective if the territory used is owned by the actual defender.
 * `attack-damage`: The damages inflicted to the territory if an attacker owns the used territory.
 
+***
 ### KOTH
 
 The King of the Hill will give victory to the first empire that hold the used territory long enough. When an empire owns the used territory, a countdown will begin. If another empire beat the owner and replace it, the countdown will be paused but not reset.
