@@ -1,7 +1,7 @@
 ## [HOME](https://github.com/Rosstail/Nodewar/wiki)
 ### Main
-* [Text](link)
-* [Text](link)
+* [Empires](link)
+* [Territory](https://github.com/Rosstail/Nodewar/wiki/Territory)
 * [Territory Objectives](https://github.com/Rosstail/Nodewar/wiki/Objectives)
 
 ### Others
