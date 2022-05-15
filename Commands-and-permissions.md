@@ -14,7 +14,9 @@ Default: true
 
 ## Empire commands
 
-Default: true
+These commands are not given to players by default because to avoid problems, the empire must also exist as a group in the permission plugin.
+
+Default: false
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
