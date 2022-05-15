@@ -5,6 +5,6 @@
 * [Text](link)
 
 ### Others
-* [Text](link)
+* [Commands and permissions](https://github.com/Rosstail/Nodewar/wiki/Commands-and-permissions)
 * [Text](link)
 * [Text](link)
