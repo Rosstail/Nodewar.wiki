@@ -19,7 +19,7 @@ You can use the default config along with [This map and worldguard regions](http
 * [Default config file](https://github.com/Rosstail/Nodewar/wiki/Default-config.yml)
 * [Locale files](https://github.com/Rosstail/Nodewar/wiki/Locale-files)
 * [Calendar](https://github.com/Rosstail/Nodewar/wiki/Calendar)
-* [Dynmap]()
+* [Dynmap](https://github.com/Rosstail/Nodewar/wiki/Dynmap)
 
 
 ***
