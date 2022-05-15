@@ -17,11 +17,13 @@ You just have this file in plugins/Nodewar/empires/ structure to follow:
 
 ```yaml
 #plugins/Nodewar/empires/empirefileexample.yml
-<String>: #id
+<String>: #empire ID
   display: <String>
-  boss-bar-color: <RED, BLUE, YELLOW, GREEN, WHITE, PURPLE, PINK>
-  friendly-fire: <Boolean>
+  boss-bar-color: <String> #<RED, BLUE, YELLOW, GREEN, WHITE, PURPLE OR PINK>
+  friendly-fire: <boolean>
   owner-uuid: <String>
+  map:
+    color: <String> # #RRGGBB
 ```
 
 The ID of an empire must be unique no matter the file, please do not use special characters such as quotes or spaces.
@@ -29,3 +31,4 @@ The ID of an empire must be unique no matter the file, please do not use special
 * boss-bar-color: Compatible only with RED, BLUE, YELLOW, GREEN, WHITE, PURPLE or PINK, it displays the bar for every players on a vulnerable territory or point when their empire are conquering a point or defending an area.
 * friendly-fire: true or false. Whether if the players of a same empire can deal damage eachother.
 * owner-uuid: The owner of the empire, if needed.
+* map.color: The filling color displayed for conquered territories on the dynmap
