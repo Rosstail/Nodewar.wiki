@@ -1,5 +1,7 @@
 Welcome to the NodeWar wiki!
 
+Nodewar is a plugin that able admin to create some battlefields with the worldguard regions ! Players can join or create an empire, fight eachothers in order to conquer the territories, giving them advantages with the regions flags !
+
 ***
 ### Default Example map / Regions (Useless on 1.3.0)
 You can use the default config along with [This map and worldguard regions](https://www.dropbox.com/sh/yvzf6ss29eucw30/AADLNTP5AFNgWGPDoJKDYIopa?dl=0)
@@ -29,6 +31,7 @@ Dependencies:
 * Worldguard
 * A permission plugin compatible with Vault (Luckperms, PermissionsEx...)
 * PlaceholdersAPI (Optional)
+* Dynmap (Optional)
 
 1. Download nodewar-<version>.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
 2. Add the jar to the `plugins/` folder in your server
