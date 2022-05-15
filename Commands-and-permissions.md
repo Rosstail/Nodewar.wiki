@@ -1,5 +1,6 @@
 Here is a list of every commands and permissions of the plugin. permissions with wildcards `*` such as `nodewar.command.empire.*` are available too. These permissions are not assigned by default.
 
+***
 ## Basic commands
 
 Default: true
@@ -34,6 +35,7 @@ Default: true
 | `/nodewar empire edit bossbarcolor [value]` | nodewar.command.empire.edit.bossbarcolor | (Owner only) Changes the bossbar color of the empire on advantages and owns - RED, BLUE, YELLOW, GREEN, WHITE, PURPLE, PINK |
 | `/nodewar empire edit color [value]` | nodewar.command.empire.edit.color | true | Changes the color displayed on the dynmap on territory owns. #RRGGBB (hexadecimal) |
 
+***
 ## Admin commands
 
 Default: OP
