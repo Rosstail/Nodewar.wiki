@@ -1,6 +1,6 @@
 ## [HOME](https://github.com/Rosstail/Nodewar/wiki)
 ### Main
-* [Empires](https://github.com/Rosstail/Nodewar/wiki/Manage-empires)
+* [Empires](https://github.com/Rosstail/Nodewar/wiki/Empires)
 * [Territory](https://github.com/Rosstail/Nodewar/wiki/Territory)
 * [Territory Objectives](https://github.com/Rosstail/Nodewar/wiki/Objectives)
 
