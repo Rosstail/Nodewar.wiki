@@ -15,5 +15,5 @@ The ID of an empire must be unique no matter the file, please do not use special
 * display: Compatible with Minecraft format and hex colors, it determines the usually displayed name of the empire.
 * boss-bar-color: Compatible only with RED, BLUE, YELLOW, GREEN, WHITE, PURPLE or PINK, it displays the bar for every players on a vulnerable territory or point when their empire are conquering a point or defending an area.
 * friendly-fire: true or false. Whether if the players of a same empire can deal damage eachother.
-* owner-uuid: The owner of the empire, if needed.
+* owner-uuid (optional): The owner of the empire, if needed.
 * map.color: The filling color displayed for conquered territories on the dynmap
