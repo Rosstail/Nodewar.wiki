@@ -20,11 +20,15 @@ disconnected-player: <String>
 too-few-arguments: <String>
 wrong-value: <String>
 
-player-join-empire: <String>
-player-set-empire: <String>
-player-leave-empire: <String>
-player-remove-empire: <String>
-player-already-in-empire: <String>
+empire:
+  create: <String>
+  player-join: <String>
+  player-set: <String>
+  player-leave: <String>
+  player-remove: <String>
+  player-already-joined: <String>
+  player-without-empire: <String>
+  target-without-empire: <String>
 
 world-set-empire: <String>
 world-neutralize: <String>
@@ -34,41 +38,26 @@ territory-set-empire: <String>
 territory-neutralize: <String>
 territory-vulnerable: <String>
 territory-invulnerable: <String>
-point-set-empire: <String>
-point-neutralize: <String>
 
-bossbar:
-  territory:
+territory:
+  bossbar:
     neutral: <String>
     under-capture: <String>
     struggle: <String>
     on-defense: <String>
-  point:
-    neutral: <String>
-    under-capture: <String>
-    neutralizing: <String>
-    on-defense: <String>
-    struggle: <String>
+  titles:
+    neutralized:
+      title: <String>
+      subtitle: <String>
+    conquered:
+      title: <String>
+      subtitle: <String>
+    defended:
+      title: <String>
+      subtitle: <String>
 
 location-does-not-exist: <String>
 world-not-used: <String>
-
-help:
-  - <String>
-  - <String>
-  - etc...
-territory-help:
-  - <String>
-  - <String>
-  - etc...
-admin-help:
-  - <String>
-  - <String>
-  - etc...
-empire-help:
-  - <String>
-  - <String>
-  - etc...
 ```
 
 ### Colours
@@ -103,16 +92,3 @@ Nodewar provides some custom placeholders that you can use both in Nodewar itsel
 * `%nodewar_territory_empire_owner%` : Shows the empire of the territory
 * `%nodewar_territory_empire_advantage%` : Shows which empire has the advantage
 * `%nodewar_territory_damaged%` : Shows if the territory has been attacked (mostly, if terrtory is under attack)
-    
-* `%nodewar_point_name%` : Shows point identifier
-* `%nodewar_point_territory%` : Shows the territory of the point
-* `%nodewar_point_attacker_ratio%` : Shows the ratio of attackers needed to capture this point
-* `%nodewar_point_world%` : Show world of the point
-* `%nodewar_point_region%` : shows region used by point
-* `%nodewar_point_display%` : shows the point display name
-* `%nodewar_point_max_resistance%` : Shows the maximum resistance of a point
-* `%nodewar_point_resistance%` : Shows the actual resistance of a point
-* `%nodewar_point_regendamage%` : Shows how many resistance per second the point lose or wins
-* `%nodewar_point_empire_owner%` : Shows the empire of the point
-* `%nodewar_point_empire_advantage%` : Shows which empire has the advantage
-* `%nodewar_point_damaged%` : Shows if the point has been attacked (mostly, if point is under attack)
