@@ -5,6 +5,23 @@ Welcome to the NodeWar wiki!
 You can use the default config along with [This map and worldguard regions](https://www.dropbox.com/sh/yvzf6ss29eucw30/AADLNTP5AFNgWGPDoJKDYIopa?dl=0)
 
 ***
+
+## [HOME](https://github.com/Rosstail/Nodewar/wiki)
+### Main
+* [Empires](https://github.com/Rosstail/Nodewar/wiki/Manage-empires)
+* [Territory](https://github.com/Rosstail/Nodewar/wiki/Territory)
+* [Territory Objectives](https://github.com/Rosstail/Nodewar/wiki/Objectives)
+
+### Others
+* [Commands and permissions](https://github.com/Rosstail/Nodewar/wiki/Commands-and-permissions)
+* [Default config file](https://github.com/Rosstail/Nodewar/wiki/Default-config.yml)
+* [Locale files](https://github.com/Rosstail/Nodewar/wiki/Locale-files)
+* [Calendar](https://github.com/Rosstail/Nodewar/wiki/Calendar)
+* [Dynmap]()
+
+
+**
+
 ## Getting Started
 1. Download nodewar-<version>.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
 2. Add the jar to the `plugins/` folder in your server
