@@ -36,3 +36,11 @@ Dependencies:
 4. (Re-) Start your server
 
 A folder named `Nodewar/` will be created on server startup.
+
+***
+
+## F.A.Q.
+
+How can I contact the developper ?
+> Ask on this website by creating an issue
+> Ask me on this discord server : [https://discord.gg/5g4fWeHAJD](https://discord.gg/5g4fWeHAJD)
