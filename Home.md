@@ -27,8 +27,7 @@ You can use the default config along with [This map and worldguard regions](http
 Dependencies:
 * Worldedit
 * Worldguard
-* Vault
-* A permission plugin (Luckperms, PermissionsEx...)
+* A permission plugin compatible with Vault (Luckperms, PermissionsEx...)
 * PlaceholdersAPI (Optional)
 
 1. Download nodewar-<version>.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
