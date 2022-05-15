@@ -53,7 +53,7 @@ Default: OP
 | ------ | ---------- | ----------- |
 | `/nodewar admin empire create [empire]` | nodewar.command.admin.empire.create | Create a new empty empire. |
 | `/nodewar admin empire edit [empire] [option] [value]` | nodewar.command.admin.empire.edit | Changes some options of the selected empire (like the Empire edit commands) |
-| `/nodewar admin empire disband [empire]` | nodewar.admin.empire.disband | Disband the selected empire. |
+| `/nodewar admin empire disband [empire]` | nodewar.command.admin.empire.disband | Disband the selected empire. |
 
 ### Admin player commands
 
