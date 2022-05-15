@@ -7,5 +7,6 @@
 ### Others
 * [Commands and permissions](https://github.com/Rosstail/Nodewar/wiki/Commands-and-permissions)
 * [Default config file](https://github.com/Rosstail/Nodewar/wiki/Default-config.yml)
+* [Locale files](https://github.com/Rosstail/Nodewar/wiki/Locale-files)
 * [Calendar](https://github.com/Rosstail/Nodewar/wiki/Calendar)
 * [Dynmap](link)
