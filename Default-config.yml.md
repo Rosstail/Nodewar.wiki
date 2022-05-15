@@ -1,75 +1,78 @@
 ```yaml
 mysql:
-  connector: mysql #can be mariadb / mysql / none
+  connector: none #can be mariadb / mysql / none
   host: localhost
   port: 3306
-  database: steelroad
+  database: database_name
   username: root
   password: ""
 
 general:
-  lang: fr_FR
+  lang: en_EN
   delay-between-database-updates: 300
   use-action-bar-on-actions: true
   debug-messages: true
-  use-calendar: true
+  use-calendar: false
+
+map:
+  update-delay: 5
 
 empires:
-  none-display: "&7Sans faction"
-  
+  none-display: "&7No Empire"
+
 calendar:
   wednesday-bf:
     start:
-        day-name: wednesday
-        system-time: "18:00"
-        vulnerable: true
-        empire: neutral
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: wednesday
+      system-time: "18:00"
+      vulnerable: true
+      empire: neutral
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
     end:
-        day-name: wednesday
-        system-time: "21:00"
-        vulnerable: false
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: wednesday
+      system-time: "21:00"
+      vulnerable: false
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
   friday-bf:
     start:
-        day-name: friday
-        system-time: "20:00"
-        vulnerable: true
-        empire: neutral
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: friday
+      system-time: "20:00"
+      vulnerable: true
+      empire: neutral
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
     end:
-        day-name: friday
-        system-time: "22:00"
-        vulnerable: false
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: friday
+      system-time: "22:00"
+      vulnerable: false
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
   sunday-bf:
     start:
-        day-name: sunday
-        system-time: "16:00"
-        vulnerable: true
-        empire: neutral
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: sunday
+      system-time: "16:00"
+      vulnerable: true
+      empire: neutral
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
     end:
-        day-name: sunday
-        system-time: "20:00"
-        vulnerable: false
-        worlds:
-            conquer:
-                territories:
-                - "the-bastion"
+      day-name: sunday
+      system-time: "20:00"
+      vulnerable: false
+      worlds:
+        Fodlan:
+          territories:
+            - "garreg-mach"
 ```
