@@ -2,8 +2,7 @@ If dynmap is installed on your server, you'll be able to see the territories fro
 
 ![image](https://user-images.githubusercontent.com/25100524/168484616-e34cc816-3543-4a7e-bfca-b7912c8c8127.png)
 
-Clicking on a territory will display his infos: territory name / region name, empire, flags...
-
+Clicking on a territory will display his infos: territory name / region name, empire, flags... If a territory is inside another one and cannot be clicked, try to change some region priority or set parency with worldguard.
 
 Fill color: Depends of the empire owner of the territory, white if neutralized.
 Border color:
