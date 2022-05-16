@@ -3,8 +3,9 @@ Welcome to the NodeWar wiki!
 Nodewar is a plugin that able admin to create some battlefields with the worldguard regions ! Players can join or create an empire, fight eachothers in order to conquer the territories, giving them advantages with the regions flags !
 
 ***
-### Default Example map / Regions (Useless on 1.3.0)
+### Default Example map / Regions
 You can use the default config along with [This map and worldguard regions](https://www.dropbox.com/sh/yvzf6ss29eucw30/AADLNTP5AFNgWGPDoJKDYIopa?dl=0)
+Fodlan is used for 1.3.0 and superior, conquer is until 1.2.
 
 ***
 
