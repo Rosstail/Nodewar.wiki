@@ -76,6 +76,7 @@ The location must be a duo of World/Territory (such as `Earth/France`, `Earth/US
 
 | Syntax | permission | description | 
 | ------ | ---------- | ----------- |
+| `/nodewar admin territory info [world]/[territory]` | nodewar.command.admin.territory.info | Displays infos of the selected territory |
 | `/nodewar admin territory setowner [world]/[territory] [value]` | nodewar.command.admin.territory.setowner | Sets the empire as owner of the selected territory |
 | `/nodewar admin territory neutralize [world]/[territory]` | nodewar.command.admin.territory.neutralize | Removes all owners of a territory |
 | `/nodewar admin territory vulnerable [world]/[territory] [value]` | nodewar.command.admin.territory.vulnerable | Toggle vulnerability of territory |
