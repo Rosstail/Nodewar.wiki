@@ -1,10 +1,17 @@
 ## [HOME](https://github.com/Rosstail/Nodewar/wiki)
-### Main
+* [Default config.yml](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Default-Config.yml)
+* [Data storage](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Data-storage)
+
+
+***
+
+### Prior 2.0
+Main
 * [Empires](https://github.com/Rosstail/Nodewar/wiki/Empires)
 * [Territory](https://github.com/Rosstail/Nodewar/wiki/Territory)
 * [Territory Objectives](https://github.com/Rosstail/Nodewar/wiki/Objectives)
 
-### Others
+Others
 * [Commands and permissions](https://github.com/Rosstail/Nodewar/wiki/Commands-and-permissions)
 * [Default config file](https://github.com/Rosstail/Nodewar/wiki/Default-config.yml)
 * [Locale files](https://github.com/Rosstail/Nodewar/wiki/Locale-files)
