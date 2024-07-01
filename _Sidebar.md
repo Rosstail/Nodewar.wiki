@@ -2,6 +2,7 @@
 * [Default config.yml](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Default-Config.yml)
 * [Language and placeholders](https://github.com/Rosstail/Nodewar/wiki/Language-system-and-placeholders)
 * [Data storage](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Data-storage)
+* [Teams](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Teams)
 * [Bossbar](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-BossBar)
 * [Battlefield](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Battlefields)
 * [Dynmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Dynmap)
