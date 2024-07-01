@@ -1,4 +1,4 @@
-[HOME](https://github.com/Rosstail/Nodewar/wiki)
+## [HOME](https://github.com/Rosstail/Nodewar/wiki)
 
 ***
 
