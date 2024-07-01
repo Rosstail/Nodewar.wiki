@@ -7,6 +7,7 @@ Nodewar is a plugin that able admin to create some battlefields with the worldgu
 * [Language and placeholders](https://github.com/Rosstail/Nodewar/wiki/Language-system-and-placeholders)
 * [Data storage](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Data-storage)
 * [Managing territories](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Manage-territories)
+  * [Objectives](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Managing-territories-%E2%80%90-Objective)
 * [Teams](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Teams)
 * [Bossbar](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-BossBar)
 * [Battlefield](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Battlefields)
