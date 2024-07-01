@@ -24,7 +24,7 @@ Dependencies:
 * Dynmap (Optional)
 * Vault (Optional)
 
-1. Download nodewar-<version>.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
+1. Download nodewar-2.0.0.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
 2. Add the jar to the `plugins/` folder in your server
 3. Be sure to have a permission plugin, Worldedit and worldguard installed in your server.
 4. (Re-) Start your server
