@@ -3,6 +3,7 @@ Welcome to the NodeWar wiki!
 Nodewar is a plugin that able admin to create some battlefields with the worldguard regions ! Players can join or create an empire, fight eachothers in order to conquer the territories, giving them advantages with the regions flags !
 
 ## Pages
+* [Commands and Permissions](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Commands-and-Permissions)
 * [Default config.yml](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Default-Config.yml)
 * [Language and placeholders](https://github.com/Rosstail/Nodewar/wiki/Language-system-and-placeholders)
 * [Data storage](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Data-storage)
