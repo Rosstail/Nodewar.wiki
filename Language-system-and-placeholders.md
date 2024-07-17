@@ -275,12 +275,6 @@ commands:
         - "[territory_battle_description]"
       result-not-on-territory: "You are not standing on a territory"
       result-on-multiple-territory: "You are standing on multiple territories: please select one of them: [territories]"
-  reload:
-    desc: "Reload current Nodewar config."
-    result: "[prefix]Reloaded config."
-  save:
-    desc: "Save instantly all online players data to storage."
-    result: "[prefix]Manually saved data of [amount] players."
 
 player:
   online: "&aONLINE"
@@ -331,17 +325,22 @@ territory:
         description:
           - "&a  Objective&d: &9CONTROL"
           - "&c    *  &eAttackers ratio&d: &f[territory_objective_minimum_attacker_ratio_percent]%"
-      siege:
-        display: "Siege"
+      keep:
         description:
-          - "&a  Objective&d: &cSIEGE"
-          - "&c    *  &eCapture points&d:"
-          - "[line_capturepoint]"
-        line-capturepoint: "&5      - &r[territory_objective_capturepoint_[index]_display]&d: [territory_objective_capturepoint_[index]_team_color_display]"
+          - "&a  Objective&d: &aKEEP"
+          - "&c    *  &eMinimum attackers&d: &f[territory_objective_minimum_attackers]"
+          - "&c    *  &eAttackers ratio&d: &f[territory_objective_minimum_attacker_ratio_percent]%"
       koth:
         display: "King of the Hill"
         description:
           - "&a  Objective&d: &6KOTH"
+          - "&c    *  &eCapture points&d:"
+          - "[line_capturepoint]"
+        line-capturepoint: "&5      - &r[territory_objective_capturepoint_[index]_display]&d: [territory_objective_capturepoint_[index]_team_color_display]"
+      siege:
+        display: "Siege"
+        description:
+          - "&a  Objective&d: &cSIEGE"
           - "&c    *  &eCapture points&d:"
           - "[line_capturepoint]"
         line-capturepoint: "&5      - &r[territory_objective_capturepoint_[index]_display]&d: [territory_objective_capturepoint_[index]_team_color_display]"
@@ -364,12 +363,11 @@ territory:
           - "&c    * &eTime left&d:&r [territory_battle_time_left]"
           - "&a  Previous battle&d:"
           - "&c    * &eWinner&d:&r [territory_battle_winner_color_display]"
-      siege:
+      keep:
         description:
           - "&a  Current battle&d:"
           - "&c    * &eStatus&d:&r [territory_battle_status]"
           - "&c    * &eAdvantage&d:&r [territory_battle_advantage_color_display]"
-          - "&c    * &eHealth&d:&r [territory_battle_health] / [territory_objective_maximum_health]"
           - "&c    * &eTime left&d:&r [territory_battle_time_left]"
           - "&a  Previous battle&d:"
           - "&c    * &eWinner&d:&r [territory_battle_winner_color_display]"
@@ -379,6 +377,15 @@ territory:
           - "&c    * &eStatus&d:&r [territory_battle_status]"
           - "&c    * &eAdvantage&d:&r [territory_battle_advantage_color_display]"
           - "&c    * &eHigh score&d:&r [territory_battle_time] / [territory_objective_time_to_reach]"
+          - "&c    * &eTime left&d:&r [territory_battle_time_left]"
+          - "&a  Previous battle&d:"
+          - "&c    * &eWinner&d:&r [territory_battle_winner_color_display]"
+      siege:
+        description:
+          - "&a  Current battle&d:"
+          - "&c    * &eStatus&d:&r [territory_battle_status]"
+          - "&c    * &eAdvantage&d:&r [territory_battle_advantage_color_display]"
+          - "&c    * &eHealth&d:&r [territory_battle_health] / [territory_objective_maximum_health]"
           - "&c    * &eTime left&d:&r [territory_battle_time_left]"
           - "&a  Previous battle&d:"
           - "&c    * &eWinner&d:&r [territory_battle_winner_color_display]"
@@ -426,14 +433,10 @@ You can use both types of colours in the plugin, Minecraft color codes and Hex c
 
 Karma provides some custom placeholders that you can use both in karma itself or on any other plugin if you have PlaceHolderAPI on the server.
 
-### PLACEHOLDERS
+### PLACEHOLDERS TODO
 
-You can use both local placeholders and PAPI placeholders in Karma.
-* To use karma placeholders locally (in karma configs, lang files etc), the structure will be `[placeholder]`
-* To use karma placeholders elsewhere (through PAPI), the structure will be `%karma_placeholder%`
-
-DO NOT ADD KARMA TO PAPI ECLOUD, ELSE YOU'LL HAVE SOME CONFLICTS
-
+You can use both local placeholders and PAPI placeholders in Nodewar.
+blablabla
 ***
 
 #### Generic placeholders
@@ -456,7 +459,7 @@ locale:
     fade-out: <int>
 ```
 
-#### Player placeholders
+#### Player placeholders TODO
 
 In PvE or PvP features, the the "player" in placeholder must be replaced by either "attacker" or "victim". Example: `[player_karma]` will become `[attacker_karma]`.
 
