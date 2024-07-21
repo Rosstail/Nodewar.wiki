@@ -13,6 +13,8 @@
 * [Bossbar](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-BossBar)
 * [Battlefield](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Battlefields)
 * [Dynmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Dynmap)
+* [API](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-API)
+
 
 ***
 
