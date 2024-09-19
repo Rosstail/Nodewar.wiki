@@ -12,7 +12,7 @@
 * [Teams](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Teams)
 * [Bossbar](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-BossBar)
 * [Battlefield](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Battlefields)
-* [Dynmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Dynmap)
+* [Webmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Webmap)
 * [API](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-API)
 
 
