@@ -12,7 +12,7 @@ Nodewar is a plugin that able admin to create some battlefields with the worldgu
 * [Teams](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Teams)
 * [Bossbar](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-BossBar)
 * [Battlefield](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Battlefields)
-* [Dynmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Dynmap)
+* [Webmap](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Hook-with-Webmap)
 * [API](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-API)
 
 ## Getting Started
@@ -25,6 +25,8 @@ Dependencies:
 * Towny (Optional)
 * Dynmap (Optional)
 * Vault (Optional)
+* SquareMap (Optional, Alpha)
+* BlueMap (Optional, Alpha)
 
 1. Download nodewar-2.0.0.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
 2. Add the jar to the `plugins/` folder in your server
