@@ -515,15 +515,3 @@ Here are the common battle and objective placeholders. Check the territory objec
 | `[territory_<id>_battle_advantage_<team_placeholder>]` | `%nodewar_territory_<id>_battle_advantage_<team_placeholder>%` | Shows the advantaged team info in the territory's current battle (See Teams placeholders) |
 | `[territory_<id>_battle_winner_<team_placeholder>]` | `%nodewar_territory_<id>_battle_winner_<team_placeholder>%` | Shows the winner team info in the territory's current battle (See Teams placeholders) |
 | `[territory_<id>_battle_<battle_placeholder>]` | `%nodewar_territory_<id>_battle_<battle_placeholder>%` | Shows territory owner current battle info (Depends of the objective) |
-***
-
-#### Eval placeholders
-
-This is a far from perfect beta feature and a bit special. The placeholder is `[eval_CONTENT]` where `CONTENT` is what you want to calculate. it can use local placeholders and MAYBE papi placeholders. No space is allowed inside `CONTENT`.
-
-If you want to use this placeholder in another plugin, use `%karma_eval_([CONTENTS])%` where contents DO NOT USE `%` characters. 
-
-* `[eval_content]` : returns the result of content, formatted through `locale.decimal-display` : `[eval_1/7]` -> `0.14` (if decimal-display is 2)
-  * `[evalint_content]` : returns the result without decimals.
-  * `[evalfloat_content]` returns the result of content, limited to 6 decimals.
-  * `[evalformat_content]` : returns the result of content, formatted through `locale.decimal-display` : `[eval_1/7]` -> `0.14` (if decimal-display is 2)
