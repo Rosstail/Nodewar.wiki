@@ -459,48 +459,62 @@ locale:
 
 #### Player placeholders TODO
 
-In PvE or PvP features, the the "player" in placeholder must be replaced by either "attacker" or "victim". Example: `[player_karma]` will become `[attacker_karma]`.
+#### Team
 
-* `[player]` : displays player name
-* `[player_uuid]` : Displays player UUID.
-* `[player_status]` : Displays if player is connected or not.
-* `[player_last_update]` : Displays the latest time the player's karma data has been updated.
+<id> means the numerical identifier of the team
+Replace `team_<id>` by `player_team` if you need to get the team of a defined player.
 
-* `[player_karma]` : Replaced by the player amount of karma. Formatted through `locale.decimal-display`
-  * `[player_karma_int]` : Display the number without decimals
-  * `[player_karma_abs]` : Display the value as positive
-  * `[player_karma_abs_int_abs]` : Display positive value without decimals
+| Local placeholder | PAPI placeholder | Description |
+| ---------- | ----------- | ---------- |
+| `[team_<id>_name]` | `%nodewar_team_<id>_name%` | Shows team name identifier |
+| `[team_<id>_display]` | `%nodewar_team_<id>_display%` | Shows team display name without colour |
+| `[team_<id>_color_display]` | `%nodewar_team_<id>_color_display%` | Displays the team name in colored format |
+| `[team_<id>_short]` | `%nodewar_team_<id>_short%` | Shows the short team name |
+| `[team_<id>_color_short]` | `%nodewar_team_<id>_color_short%` | Displays the short team name in colored format |
+| `[team_<id>_color]` | `%nodewar_team_<id>_color%` | Shows team color as text |
+| `[team_<id>_open]` | `%nodewar_team_<id>_open%` | Displays formatted text of if the team is open to public |
+| `[team_<id>_permanent]` | `%nodewar_team_<id>_permanent%` | Displays formatted text of if the team is permanent |
+| `[team_<id>_creation_date]` | `%nodewar_team_<id>_creation_date%` | Displays formatted team creation date and time |
 
-* `[player_previous_karma]` : Replaced by the player amount of karma. Formatted through `locale.decimal-display`
-  * `[player_previous_karma_int]` : Display the number without decimals
-  * `[player_previous_karma_abs]` : Display the value as positive
-  * `[player_previous_karma_int_abs]` : Display positive value without decimals
+#### Territory
 
-* `[player_karma_diff]` : Replaced by the player `karma - previous karma`. Formatted through `locale.decimal-display`
-  * `[player_karma_int_diff]` : Display the number without decimals
-  * `[player_karma_abs_diff]` : Display the value as positive
-  * `[player_karma_abs_int_abs_diff]` : Display positive value without decimals
+<id> means the numerical identifier of the territory
+`territory_placeholder` can also be used without `<id>_`on some occasions: i.e. territory own description.
 
-* `[player_tier]` : Shows the tier identifier of player.
-  * `[player_tier_display]` : Shows the tier display.
-  * `[player_tier_short]` : Shows the tier shortened display.
-  * `[player_tier_minimum_karma]` : Shows the minimum karma of the player tier.
-  * `[player_tier_maximum_karma]` : Shows the maximum karma of the player tier.
+| Local placeholder | PAPI placeholder | Description |
+| ---------- | ----------- | ---------- |
+| `[territory_<id>_name]` | `%nodewar_territory_<id>_name%` | Shows territory name identifier |
+| `[territory_<id>_display]` | `%nodewar_territory_<id>_display%` | Displays the territory name |
+| `[territory_<id>_world]` | `%nodewar_territory_<id>_world%` | Displays the world name of the territory |
+| `[territory_<id>_type]` | `%nodewar_territory_<id>_type%` | Shows the name/identifier of the type of territory  |
+| `[territory_<id>_type_display]` | `%nodewar_territory_<id>_type_display%` | Displays the type display name of the territory |
+| `[territory_<id>_description]` | `%nodewar_territory_<id>_description%` | Displays territory description as depicted in the locale file |
+| `[territory_<id>_desc_line]` | `%nodewar_territory_<id>_desc_line%` | Displays the territory description as depicted in the territory/territory time config |
+| `[territory_<id>_prefix]` | `%nodewar_territory_<id>_prefix%` | Displays the prefix of territory |
+| `[territory_<id>_suffix]` | `%nodewar_territory_<id>_suffix%` | Displays the suffix of territory |
+| `[territory_<id>_protected]` | `%nodewar_territory_<id>_color%` | Displays if the territory is protected or vulnerable |
+| ------- | ------- | ------- |
+| `[territory_<id>_team_<team_placeholder>]` | `%nodewar_territory_<id>_team_<team_placeholder>%` | Shows territory owner team info (See Teams placeholders) |
 
-* `[player_previous_tier]` : Shows the tier identifier of player.
-  * `[player_previous_tier_display]` : Shows the tier display.
-  * `[player_previous_tier_short]` : Shows the tier shortened display.
-  * `[player_previous_tier_minimum_karma]` : Shows the minimum karma of the player previous tier.
-  * `[player_previous_tier_maximum_karma]` : Shows the maximum karma of the player previous tier.
 
-* `[player_wanted_status]` : Shows the innocent/wanted state display.
-  * `[player_wanted_status_short]` : Shows the shortened innocent/wanted state display.
+#### Territory objective and battle
 
-* `[player_wanted_time]` : Shows the timestamp of wanted time expiration. Formatted through `locale.decimal-display`
-  * `[player_wanted_time_display]` : Shows the timestamp of wanted time expiration formatted with the lang file countdown.
-  * `[player_wanted_time_delay]` : Shows the amount of time left in milliseconds. Formatted through `locale.decimal-display`
-  * `[player_wanted_time_delay_display]` : Shows the amount of time left formatted with the lang file countdown.
+<id> means the numerical identifier of the territory
+`territory_placeholder` can also be used without `<id>_`on some occasions: i.e. territory own description.
+Here are the common battle and objective placeholders. Check the territory objective page to check the specific placeholders of each objectives
 
+| Local placeholder | PAPI placeholder | Description |
+| ---------- | ----------- | ---------- |
+| `[territory_<id>_objective_name]` | `%nodewar_territory_<id>_objective_name%` | Shows the objective type of territory |
+| `[territory_<id>_objective_display]` | `%nodewar_territory_<id>_objective_display%` | Displays the formatted objective name of territory |
+| `[territory_<id>_objective_description]` | `%nodewar_territory_<id>_objective_description%` | Displays the formatted objective description of the territory |
+| `[territory_<id>_objective_<objective_placeholder>]` | `%nodewar_territory_<id>_objective_<objective_placeholder>%` | Shows territory owner team info (Depends of the objective) |
+| ------- | ------- | ------- |
+| `[territory_<id>_battle_status]` | `%nodewar_territory_<id>_battle_status%` | Shows the actual state of the current battle |
+| `[territory_<id>_battle_direction]` | `%nodewar_territory_<id>_battle_direction%` | Shows an arrow "====>" "<====" or "<---> depending of the current battle advantage |
+| `[territory_<id>_battle_advantage_<team_placeholder>]` | `%nodewar_territory_<id>_battle_advantage_<team_placeholder>%` | Shows the advantaged team info in the territory's current battle (See Teams placeholders) |
+| `[territory_<id>_battle_winner_<team_placeholder>]` | `%nodewar_territory_<id>_battle_winner_<team_placeholder>%` | Shows the winner team info in the territory's current battle (See Teams placeholders) |
+| `[territory_<id>_battle_<battle_placeholder>]` | `%nodewar_territory_<id>_battle_<battle_placeholder>%` | Shows territory owner current battle info (Depends of the objective) |
 ***
 
 #### Eval placeholders
