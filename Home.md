@@ -18,15 +18,18 @@ Nodewar is a plugin that able admin to create some battlefields with the worldgu
 ## Getting Started
 
 Dependencies:
-* Worldedit
-* Worldguard
-* A permission plugin compatible with Vault (Luckperms actually)
+* Region systems (mandatory)
+  * Worldedit AND Worldguard
+* A permission plugin compatible with Vault (Mandatory)
+  * GroupManager
+  * Luckperms
+* Webmap(s) (optional)
+  * Dynmap
+  * SquareMap (Alpha)
+  * BlueMap (Alpha)
 * PlaceholdersAPI (Optional)
 * Towny (Optional)
-* Dynmap (Optional)
 * Vault (Optional)
-* SquareMap (Optional, Alpha)
-* BlueMap (Optional, Alpha)
 
 1. Download nodewar-2.0.0.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
 2. Add the jar to the `plugins/` folder in your server
