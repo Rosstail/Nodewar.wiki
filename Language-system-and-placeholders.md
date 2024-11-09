@@ -310,7 +310,7 @@ territory:
     - "  &r&9Info&d:"
     - "    &c* &6World&d:&r [territory_world]"
     - "    &c* &6Type&d:&r [territory_type_display]"
-    - "    &c* &6Protected&d:&r [territory_protected]"
+    - "    &c* &6Protected&d:&r [territory_protected_short][territory_protected]"
     - "    &c* &6Line:&r [territory_desc_line]"
     - "    &c* &6Owner&d:&r {[territory_team_color]}[territory_team_display]"
   objective:
@@ -345,13 +345,7 @@ territory:
   battle:
     types:
       none:
-        description:
-          - "  &9Current battle&d:"
-          - "    &c* &6Status&d:&r [territory_battle_status]"
-          - "    &c* &6Advantage&d:&r [territory_battle_advantage_color_display]"
-          - "    &c* &6Time left&d:&r [territory_battle_time_left]"
-          - "  &9Previous battle&d:"
-          - "    &c* &6Winner&d:&r [territory_battle_winner_color_display]"
+        description: []
       control:
         description:
           - "  &9Current battle&d:"
@@ -392,6 +386,10 @@ territory:
       ongoing: "&6Ongoing"
       ending: "&7Ending"
       ended: "&8Ended"
+      waiting-short: "&5⌛"
+      ongoing-short: "&6⚔"
+      ending-short: "🕊🏁"
+      ended-short: "&f🕊"
     alert:
       global:
         defend:
@@ -406,18 +404,28 @@ territory:
           disadvantage: "&cYour team is getting repelled at [territory_display]" # territory-wide
           victory: "&bYour team has conquered [territory_display] !" # server-wide
           defeat: "&4Your team has been repelled at [territory_display]..." # server-wide
+  enter: "[msg-actionbar]Entering [territory_display] territory."
+  leave: "[msg-actionbar]Leaving [territory_display] territory."
   bossbar:
     global:
-      wild: "[territory_display] - [territory_battle_status]"
-      occupied: "[territory_display] - {[territory_team_color]}[territory_team_display] - [territory_battle_status]"
-      battle: "[territory_display] - {[territory_team_color]}[territory_team_display]&r {[territory_battle_advantage_color]}[territory_battle_direction]&r {[territory_battle_advantage_color]}[territory_battle_advantage_display]"
+      wild: "[territory_display] - [territory_protected_short] - [territory_battle_status_short] [territory_battle_status]"
+      occupied: "[territory_display] - [territory_protected_short] - [territory_battle_status_short] [territory_battle_status] - {[territory_team_color]}[territory_team_display]"
+      battle: "[territory_display] - [territory_protected_short][territory_battle_status_short] - {[territory_team_color]}[territory_team_display] - {[territory_battle_advantage_color]}[territory_battle_direction]&r {[territory_battle_advantage_color]}[territory_battle_advantage_display]"
+      battle-ending: "[territory_display] - [territory_protected_short] - [territory_battle_status_short] [territory_battle_status] [territory_battle_ending_time_left] - {[territory_team_color]}[territory_team_display]"
+      battle-ended: "[territory_display] - [territory_protected_short] - [territory_battle_status_short] [territory_battle_status] [territory_battle_grace_time_left] - {[territory_team_color]}[territory_team_display]"
+    arrow:
+      no-advantage: "↔"
+      left-to-right: "→"
+      right-to-left: "←"
   protected: "&aProtected"
+  protected-short: "&a🔒"
   vulnerable: "&cVulnerable"
+  vulnerable-short: "&c🔓"
 ```
 
 ### Fallback system
 
-Karma possesses a fallback system for the lang files. If your lang file is unknown or misconfigured, the default en_EN.yml file will be used instead.
+Nodewar possesses a fallback system for the lang files. If your lang file is unknown or misconfigured, the default en_EN.yml file will be used instead.
 
 In the case you use an edited/custom file missing some critical text entries, these critical lines will use the default en_EN.yml file to avoid errors. If the entries are empty and not critical, no message will be sent (report any error message. This is not normal). 
 
@@ -511,7 +519,10 @@ Here are the common battle and objective placeholders. Check the territory objec
 | `[territory_<id>_objective_<objective_placeholder>]` | `%nodewar_territory_<id>_objective_<objective_placeholder>%` | Shows territory owner team info (Depends of the objective) |
 | ------- | ------- | ------- |
 | `[territory_<id>_battle_status]` | `%nodewar_territory_<id>_battle_status%` | Shows the actual state of the current battle |
+| `[territory_battle_status_short]`| `%nodewar_territory_<id>_battle_status_short%` | Shows the shortened actual state of the current battle |
 | `[territory_<id>_battle_direction]` | `%nodewar_territory_<id>_battle_direction%` | Shows an arrow "====>" "<====" or "<---> depending of the current battle advantage |
 | `[territory_<id>_battle_advantage_<team_placeholder>]` | `%nodewar_territory_<id>_battle_advantage_<team_placeholder>%` | Shows the advantaged team info in the territory's current battle (See Teams placeholders) |
 | `[territory_<id>_battle_winner_<team_placeholder>]` | `%nodewar_territory_<id>_battle_winner_<team_placeholder>%` | Shows the winner team info in the territory's current battle (See Teams placeholders) |
+| `[territory_<id>_battle_ending_time_left]` | `%nodewar_territory_<id>_battle_ending_time_left%` | If ending, shows the remaining time of the ENDING battle before entering ENDED state |
+| `[territory_<id>_battle_grace_time_left]` | `%nodewar_territory_<id>_battle_grace_time_left>%` | If ended, shows the remaining time of the grace period before restarting |
 | `[territory_<id>_battle_<battle_placeholder>]` | `%nodewar_territory_<id>_battle_<battle_placeholder>%` | Shows territory owner current battle info (Depends of the objective) |
