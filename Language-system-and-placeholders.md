@@ -21,7 +21,7 @@ prefix: "&f[&cNW&f]&r "
 format:
   datetime: "yyyy-MM-dd HH:mm:ss"
   datetime-never: "&7Never"
-  countdown: "{dd}d {HH}:{mm}:{ss}" #use dd, d, hh, h, mm, m, ss, s
+  countdown: "{dd}d {HH}:{mm}:{ss}" #use dd, d, hh, h, mm, m, ss, s between {}
 
 storage:
   type: "[prefix]Use [type] storage type."
@@ -272,6 +272,23 @@ commands:
         - "[territory_battle_description]"
       result-not-on-territory: "You are not standing on a territory"
       result-on-multiple-territory: "You are standing on multiple territories: please select one of them: [territories]"
+  battlefield:
+    desc: "Battlefield commands"
+    check:
+      desc: "Check status of a battlefield"
+      result:
+        - "[prefix]&2[battlefield_id] &7- &6[battlefield_display] &r&d:"
+        - "  &r&9Info &d:"
+        - "    &c* &6Status &d:&r [battlefield_status] for [battlefield_delay]"
+        - "    &c* &6Opens at &d:&r [battlefield_start_time] for [battlefield_duration]"
+        - "    &c* &6Closes at &d:&r [battlefield_close_time]"
+        - "    &c* &6Territories &d:&r"
+        - "[battlefield_territory_list_line]"
+      result-territory-list-line: "      &5 - &r[territory_display] &r[[territory_team_color_display]&r]"
+    list:
+      desc: "Check the list of battlefields"
+      result-header: "[prefix]&bBattlefield list &8:"
+      result-line: "&a► [battlefield_display] ([battlefield_name])&r is [battlefield_status] for [battlefield_delay]"
 
 player:
   online: "&aONLINE"
@@ -526,3 +543,17 @@ Here are the common battle and objective placeholders. Check the territory objec
 | `[territory_<id>_battle_ending_time_left]` | `%nodewar_territory_<id>_battle_ending_time_left%` | If ending, shows the remaining time of the ENDING battle before entering ENDED state |
 | `[territory_<id>_battle_grace_time_left]` | `%nodewar_territory_<id>_battle_grace_time_left>%` | If ended, shows the remaining time of the grace period before restarting |
 | `[territory_<id>_battle_<battle_placeholder>]` | `%nodewar_territory_<id>_battle_<battle_placeholder>%` | Shows territory owner current battle info (Depends of the objective) |
+
+### Battlefield (only on /nodewar battlefield commands)
+| Local placeholder | PAPI placeholder | Description |
+| ---------- | ----------- | ---------- |
+| `[battlefield_name]` | `---` | Displays battlefield name |
+| `[battlefield_id]` | `---` | Displayed battlefield numerical identifier |
+| `[battlefield_display]` | `---` | Shows the battlefield display name |
+| `[battlefield_start_time]` | `---` | Shows the current/next opening formatted datetime |
+| `[battlefield_start_time_left]` | `---` | Shows the current/next opening formatted countdown  |
+| `[battlefield_close_time]` | `---` | Shows the current/next closing formatted datetime |
+| `[battlefield_close_time_left]` | `---` | Shows the current/next closing formatted countdown |
+| `[battlefield_status]` | `---` | Displays wether the battlefield is open or not |
+| `[battlefield_delay]` | `---` | Displays the formatted countdown before the next status change |
+| `[battlefield_territory_<territory placeholder>]` | `---` | Territory placeholder for each territory line on the `/nodewar battlefield list` command |
