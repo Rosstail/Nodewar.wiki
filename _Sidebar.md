@@ -5,6 +5,7 @@
 ## Pages
 * [Commands and permissions](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Commands-and-Permissions)
 * [Default config.yml](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Default-Config.yml)
+* [Spltiting config.yml](https://github.com/Rosstail/Nodewar/wiki/Splitting-Config.yml)
 * [Language and placeholders](https://github.com/Rosstail/Nodewar/wiki/Language-system-and-placeholders)
 * [Data storage](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Data-storage)
 * [Managing territories](https://github.com/Rosstail/Nodewar/wiki/2.0-%E2%80%90-Manage-territories)
