@@ -30,6 +30,7 @@ Dependencies:
   * BlueMap (Alpha)
 * PlaceholdersAPI (Optional)
 * Towny (Optional)
+* UltimateClans (optional)
 * Vault (Optional)
 
 1. Download nodewar-2.0.0.jar from [Nodewar - Spigot](https://www.spigotmc.org/resources/nodewar.98373/)
