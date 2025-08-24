@@ -47,3 +47,7 @@ A folder named `Nodewar/` will be created on server startup.
 #### Q. How can I contact the developper or do some bug report ?
 > Ask on this website by creating an issue
 > Ask me on this discord server : [https://discord.gg/5g4fWeHAJD](https://discord.gg/5g4fWeHAJD)
+
+#### Why is a permission plugin mandatory ?
+> Because Worldguard use either player name or permission group name to determine if you are a member/owner of a region. It is easier, faster and more robust to use only one group name than a list of player names.
+> This will change upon Worldguard 7.1 releases (when, I don't know).
